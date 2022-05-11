@@ -2,8 +2,8 @@
 开发这告诉编译器该变量是易变的，时刻注意该变量的易变的，每次读取该变量的值重新冲内存中读取。
 
 `
-volatile int a;
 
+volatile int a;
 main()
 
 {
@@ -13,7 +13,6 @@ main()
 	b = a;
 
 	printf("b = %d\n", b);
-
 }
 `
 
