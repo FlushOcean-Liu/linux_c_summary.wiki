@@ -3,11 +3,17 @@
 
 `
 volatile int a;
+
 main()
+
 {
+
 	a=0;
+
 	b = a;
+
 	printf("b = %d\n", b);
+
 }
 `
 
